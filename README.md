@@ -1,5 +1,13 @@
 # Fillo — Your Info. Every Form. Filled Smarter.
 
+## Team and attribution
+
+Fillo is an AI312 team project by Rowan Mahmoud, Rewan Hany, and Merhan Medhat.
+
+- Original repository: [Merhan Medhat's fillo](https://github.com/merhanmedhat2006-max/fillo)
+- Rowan's contribution: I optimised the fuzzy decision thresholds with a genetic algorithm, particle swarm and ant colony optimisation, then added an MLP module that learns the assignment step.
+
+
 Upload a CV/PDF/scan → review extracted data → paste a form URL → preview AI mappings with confidence → approve → Fillo fills (never submits).
 
 ## Run
